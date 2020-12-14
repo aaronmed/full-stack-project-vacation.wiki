@@ -16,3 +16,5 @@
 
 5. By default the server gonna deploy on <br/>
 http://localhost:8100/
+
+6. Now you have the whole application running ready to use!
