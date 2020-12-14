@@ -6,7 +6,7 @@
 2. Go to frontend folder <br/> 
 `cd frontend`
 
-> Require: Installed [https://nodejs.org/es/](Node JS) to execute npm commands
+> Require: Installed Node JS to execute npm commands
 3. Install Ionic <br/>
 `npm install -g @ionic/cli`
 
