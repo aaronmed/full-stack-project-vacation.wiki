@@ -6,11 +6,11 @@
 2. Go to frontend folder <br/> 
 `cd frontend`
 
-> Require: Install Node JS to execute npm commands
+> Require: Install <a href="https://nodejs.org/es/">Node JS</a> to execute npm commands
 3. Install Ionic <br/>
 `npm install -g @ionic/cli`
 
-4. Now we will have to deploy the client
+4. Now we will have to deploy the client <br/>
 `ionic serve`
 
 5. By default the server gonna deploy on <br/>
