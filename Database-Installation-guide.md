@@ -8,4 +8,4 @@
 2. Found the .sql file to deploy the database <br/>
 `db_vacations.sql`
 
-3. In my case, I used <a src="https://www.mysql.com/products/workbench/">MySQL Workbench</a> to run that .sql file
+3. In my case, I used <a href="https://www.mysql.com/products/workbench/">MySQL Workbench</a> to run that .sql file
