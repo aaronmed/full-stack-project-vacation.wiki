@@ -1,1 +1,17 @@
-Frontend
+# Frontend Installation
+
+1. Clone this repository <br/> 
+`https://github.com/aaronmed/full-stack-project-vacation`
+
+2. Go to frontend folder <br/> 
+`cd frontend`
+
+> Require: Installed [https://nodejs.org/es/](Node JS) to execute npm commands
+3. Install Ionic <br/>
+`npm install -g @ionic/cli`
+
+4. Now we will have to deploy the client
+`ionic serve`
+
+5. By default the server gonna deploy on <br/>
+http://localhost:8100/
